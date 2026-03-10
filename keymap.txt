@@ -1,0 +1,39 @@
+ctrl+shift+k        delete line
+ctrl+shift+alt+up   duplicate line up (needs fix)
+ctrl+shift+alt+down duplicate line down (needs fix)
+ctrl+shift+p        open commands palette
+ctrl+p              open project file drawer
+ctrl+d              find next occurance of the word under cursor
+alt+up/down         move line up or down
+ctrl+j              open/close bottom pane (terminal)
+ctrl+b              open/close left pane (files/git/collab)
+alt+g,b             open/close git blame panel
+
+ctrl+alt+b          open/close right pane (agent)
+    ctrl+shift+alt+n    new agent chat (while in agents pane)
+    ctrl+shift+r        review changes (while in agents pane)
+        ctrl+f8              move to next hunk (while in git review pane)
+        ctrl+shift+f8        move to previous hunk (while in git review pane)
+        ctrl+shift+y         accept all changes (while in git review pane)
+        ctrl+shift+n         reject all changes (while in git review pane)
+
+ctrl+shift+g        show git changes in left pane
+    ctrl+g, d           open changeset in new tab
+
+Editor context
+ctrl+shift+e        show files tree in left pane
+ctrl+shift+c        open collab pane in left pane
+ctrl+shift+f        project search
+    ctrl+alt+shift+h    toggle find & replace
+shift+alt+right     expand selection (block > function > class)
+ctrl+k,shift+enter  pin/unpin tab
+ctrl+shift+r        run last tests (while in editor pane)
+
+ctrl+m              jump to start/end of string under caret
+ctrl+enter          inline assist with zed agent
+
+ctrl+k,m            select buffer language
+ctrl+shift+i        format buffer for the selected language
+ctrl+shift+o        list buffer symbols (methods, properties, etc.)
+
+ctrl+alt+l          open language servers list
