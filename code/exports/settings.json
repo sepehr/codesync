@@ -1,0 +1,55 @@
+// Place your settings in this file to overwrite the default settings
+{
+    "editor.fontSize": 14,
+    "editor.fontLigatures": true,
+    "editor.fontFamily": "Inconsolata, Cascadia Code, Hasklig, Fira Code, monospace",
+    "telemetry.enableCrashReporter": false,
+    "telemetry.enableTelemetry": false,
+    "editor.wordWrapColumn": 120,
+    "workbench.colorTheme": "Ocean Dark Extended",
+    "workbench.iconTheme": "vs-minimal",
+    "workbench.statusBar.feedback.visible": false,
+    "breadcrumbs.enabled": true,
+    "editor.tabSize": 2,
+    "javascript.validate.enable": false,
+    "liveshare.featureSet": "insiders",
+    "sync.autoDownload": true,
+    "sync.autoUpload": true,
+    "sync.removeExtensions": false,
+    "sync.gist": "d860881853806019ece8ed5128d70d47",
+    "sync.forceUpload": false,
+    "workbench.startupEditor": "newUntitledFile",
+    "comments.openPanel": "neverOpen",
+    "editor.definitionLinkOpensInPeek": true,
+    "editor.dragAndDrop": false,
+    "files.insertFinalNewline": true,
+    "workbench.list.multiSelectModifier": "alt",
+    "workbench.list.openMode": "doubleClick",
+    "workbench.editor.highlightModifiedTabs": true,
+    "debug.allowBreakpointsEverywhere": true,
+    "debug.showBreakpointsInOverviewRuler": true,
+    "flow.enabled": false,
+    "flow.runOnEdit": false,
+    "flow.showStatus": false,
+    "flow.useBundledFlow": false,
+    "flow.useCodeSnippetOnFunctionSuggest": false,
+    "flow.useLSP": false,
+    "kite.showWelcomeNotificationOnStartup": false,
+    "liveshare.presence": true,
+    "files.trimTrailingWhitespace": true,
+    "[markdown]": {
+        "files.trimTrailingWhitespace": false,
+        "editor.wordWrap": "on",
+        "editor.quickSuggestions": {
+            "comments": "off",
+            "strings": "off",
+            "other": "off"
+        }
+    },
+    "editor.rulers": [
+    120
+    ],
+    "pieces.setCopilotLocation": true,
+    "security.workspace.trust.untrustedFiles": "open",
+    "pieces.OS.launchOnStartup": "Yes"
+}
